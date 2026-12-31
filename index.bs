@@ -389,7 +389,7 @@ spec: RFC8941; urlPrefix: https://datatracker.ietf.org/doc/html/rfc8941#
     Document-Policy = <a>sf-dictionary</a>
 
     If any dictionary member name does not name a supported configuration point
-    or the special value "*", then the dictionary memver will be ignored by the
+    or the special value "*", then the dictionary member will be ignored by the
     processing steps.
   </section>
   <section>
@@ -923,7 +923,7 @@ spec: RFC8941; urlPrefix: https://datatracker.ietf.org/doc/html/rfc8941#
   model:
 
   * Exposure of behavior in a cross-origin subframe to its embedder.
-  * Exposure of embedder state to the embedded document thorough policy.
+  * Exposure of embedder state to the embedded document through policy.
   * Unanticipated behavior change by blindly accepting a required policy.
 
   To a degree, these concerns are already present in the web platform, and this
@@ -936,9 +936,9 @@ spec: RFC8941; urlPrefix: https://datatracker.ietf.org/doc/html/rfc8941#
 
   ## Exposure of cross-origin behavior ## {#exposure-of-cross-origin-behavior}
 
-  Configuraton points should be designed such that a violation of the policy in
+  Configuration points should be designed such that a violation of the policy in
   a framed document is not observable by documents in other frames. For
-  instance, a hypothetical feature which caused a event to be fired in the
+  instance, a hypothetical feature which caused an event to be fired in the
   embedding document if it is used while disabled by policy, could be used to
   extract information about the state of an embedded document. If the feature is
   known only to be used while a user is logged in to the site, for instance,
