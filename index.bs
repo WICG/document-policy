@@ -509,7 +509,7 @@ spec: RFC8941; urlPrefix: https://datatracker.ietf.org/doc/html/rfc8941#
           <var ignore>browsingContext</var> from <var ignore>response</var>.
 
       * Change step 6 (renumbered now to 8) to read:
-        7. Let <var ignore>document</var> be a new Document, whose type is <var
+        8. Let <var ignore>document</var> be a new Document, whose type is <var
           ignore>type</var>, content type is <var ignore>contentType</var>,
           origin is <var ignore>origin</var>, permissions policy is <var
           ignore>permissionsPolicy</var>, active sandboxing flag set is <var
